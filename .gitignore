@@ -1,0 +1,5 @@
+# Packages et dépendances
+dbt_packages/
+dbt_internal_packages/
+logs/
+target/

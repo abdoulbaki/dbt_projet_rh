@@ -1,0 +1,17 @@
+name: 'rh_project'
+version: '1.0.0'
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'rh_project' 
+
+
+models:
+  rh_project:
+    # Config indicated by + and applies to all files under models/example/
+    stg:
+      +materialized: table 
+      +schema: stg
+
+    dtm:
+      +materialized: table
+      +schema: dtm

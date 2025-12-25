@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: stg_employes
+    description: "Table de staging des employés"
+    columns:
+      - name: employe_id
+        description: "Identifiant unique de l'employé"
+        tests:
+          - not_null
+          - unique
+
+      - name: email
+        description: "Email de l'employé"
+        tests:
+          - not_null
+          - unique
+
+      - name: nom
+        description: "Nom de l'employé"
+        tests:
+          - not_null
+
+      - name: prenom
+        description: "Prénom de l'employé"
+        tests:
+          - not_null
+
+
+      - name: date_embauche
+        description: "Date d'embauche de l'employé"
+        tests:
+          - not_null
+
+      - name: statut
+        description: "Statut de l'employé"
+        tests:
+          - not_null

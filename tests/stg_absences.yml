@@ -1,0 +1,45 @@
+version: 2
+
+models:
+  - name: stg_absences
+    description: "Absences nettoyées et normalisées"
+
+    columns:
+      - name: absence_id
+        description: "Identifiant unique de l'absence"
+        tests:
+          - not_null
+          - unique
+
+      - name: employe_id
+        description: "Employé concerné par l'absence"
+        tests:
+          - not_null
+
+      - name: type_absence
+        description: "Type d'absence"
+        tests:
+          - not_null
+
+      - name: date_debut
+        description: "Date de début de l'absence"
+        tests:
+          - not_null
+
+      - name: date_fin
+        description: "Date de fin de l'absence"
+        tests:
+          - not_null
+
+      - name: statut_demande
+        description: "Statut de la demande d'absence"
+        tests:
+          - not_null
+
+      - name: est_approuvee
+        description: "Indique si l'absence est approuvée"
+        tests:
+          - not_null
+
+      - name: commentaire
+        description: "Commentaire libre de l'absence"

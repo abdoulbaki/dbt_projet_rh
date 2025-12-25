@@ -1,0 +1,13 @@
+
+version: 2
+
+sources:
+  - name: raw_data_rh
+    database: RH_DATABASE
+    schema: RAW_DATA
+    
+    tables:
+      - name: EMPLOYES
+      - name: DEPARTEMENTS
+      - name: POSTES
+      - name: ABSENCES
